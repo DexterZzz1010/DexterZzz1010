@@ -1,9 +1,9 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F70202&random=false&width=435&lines=Welcome+to+Dexter's+Github)](https://git.io/typing-svg)
 
 ### Hi there 👋
-⏳ Year progress { ████████████████████████████▁▁ } 95.21 %
+⏳ Year progress { ████████████████████████████▁▁ } 95.45 %
 ---
-⏰ Updated on Mon, 14 Dec 2026 11:57:37 GMT
+⏰ Updated on Tue, 15 Dec 2026 09:35:33 GMT
 ---
 
 
